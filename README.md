@@ -12,7 +12,7 @@ Install from GitHub:
 omp plugin install git:github.com/jSwoord/omp-split-editor-rex
 ```
 
-For base Pi (`@earendil-works/pi-coding-agent`), use the companion package `@jsword/pi-rex-editor-pi` instead. The two packages share the Rex split implementation but target different host APIs.
+For base Pi (`@earendil-works/pi-coding-agent`), use the companion package `@jsword/pi-split-editor-rex` instead. The two packages share the Rex split implementation but target different host APIs.
 
 For local development, run `omp plugin link "$PWD"` from this directory, or try it without installing with `omp -e .`.
 
