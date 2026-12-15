@@ -4,13 +4,23 @@ Edit a Pi prompt in a live Rex split, without suspending Pi.
 
 ## Install
 
-Requires Pi, Rex, and a terminal editor (`nvim` by default). From this directory:
+Requires Pi, Rex (including the `rex` CLI on your PATH), and a terminal editor (`nvim` by default).
+
+Install from GitHub:
 
 ```sh
-pi install "$PWD"
+pi install git:github.com/jSwoord/pi-split-editor-rex
 ```
 
-Or try it without installing: `pi -e .`. If `split-editor` or another custom editor extension is installed, disable it in `pi config` before using this extension: both replace Pi's editor component.
+Or, once published to npm:
+
+```sh
+pi install npm:@jsword/pi-rex-editor
+```
+
+For local development, run `pi install "$PWD"` from this directory, or try it without installing with `pi -e .`.
+
+If `split-editor` or another custom editor extension is installed, disable it in `pi config` before using this extension: both replace Pi's editor component.
 
 ## Use
 
