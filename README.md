@@ -1,4 +1,4 @@
-# pi-rex-editor
+# pi-rex-editor-pi
 
 Edit a Pi prompt in a live Rex split, without suspending Pi.
 
@@ -12,11 +12,7 @@ Install from GitHub:
 pi install git:github.com/jSwoord/pi-split-editor-rex
 ```
 
-Or, once published to npm:
-
-```sh
-pi install npm:@jsword/pi-rex-editor
-```
+For base Pi (`@earendil-works/pi-coding-agent`), use the companion package `@jsword/pi-rex-editor-pi` instead. The two packages share the Rex split implementation but target different host APIs.
 
 For local development, run `pi install "$PWD"` from this directory, or try it without installing with `pi -e .`.
 
