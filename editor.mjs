@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 export async function editInRex({ text, session, block, cwd, editor, signal }) {
-  const dir = await mkdtemp(join(tmpdir(), "pi-rex-editor-"));
+  const dir = await mkdtemp(join(tmpdir(), "omp-split-editor-rex-"));
   const file = join(dir, "prompt.md");
   let cleanup = false;
   try {

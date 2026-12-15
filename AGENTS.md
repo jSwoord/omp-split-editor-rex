@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-GitHub Issues for `jSwoord/pi-split-editor-rex`, using the `gh` CLI. See `docs/agents/issue-tracker.md`.
+GitHub Issues for `jSwoord/omp-split-editor-rex`, using the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

@@ -1,5 +1,5 @@
 {
-  "name": "@jsword/pi-rex-editor",
+  "name": "@jsword/omp-split-editor-rex",
   "version": "0.1.1",
   "description": "Edit Pi prompts in a live Rex split.",
   "type": "module",
